@@ -4,7 +4,7 @@
 
 # --- Serveur web ---
 fastapi~=0.143.0
-uvicorn[standard]~=0.54.0
+uvicorn[standard]~=0.55.0
 python-multipart~=0.0.20      # import PDF (multipart/form-data)
 
 # --- Validation ---
